@@ -162,3 +162,6 @@ test = [
 
 3.
 ![VM DB](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/vm-db.png)
+
+4.
+![Terraform Outputs](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/terraform-outputs.png)
