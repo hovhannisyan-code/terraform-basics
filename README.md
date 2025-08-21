@@ -152,6 +152,8 @@ test = [
 - не указан параметр zone в ресурсе yandex_compute_instance
 - core_fraction = 5 - значение должно быть 20, 50, 100
 - cores = 1 - allowed core number: 2, 4 в этом платформе
+- preemptible = true — прерываемые ВМ намного дешевле.
+- core_fraction — доля производительности vCPU
 
 ![Yandex Cloud VM](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/yc-cloud.png)
 
@@ -168,3 +170,23 @@ test = [
 
 5.
 ![Local Vars](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/local-vars.png)
+
+6.
+**locals.tf**
+```hcl
+merged_metadata = merge(
+    var.common_metadata,
+    {
+      "ssh-keys" = "ubuntu:${var.vms_ssh_root_key}"
+    }
+)
+  ```
+  ![Map Metadata](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/map-metadata.png)
+
+
+7.
+
+    1. `local.test_list[1]`
+    2. `length(local.test_list)`
+    3. `local.test_map["admin"]`
+    4. `"${local.test_map["admin"]} is admin for ${local.test_list[2]} server based on OS ${local.servers[local.test_list[2]].image} with ${local.servers[local.test_list[2]].cpu} vcpu, ${local.servers[local.test_list[2]].ram} ram and ${length(local.servers[local.test_list[2]].disks)} virtual disks"`

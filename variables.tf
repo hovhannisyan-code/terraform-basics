@@ -82,11 +82,41 @@ variable "vm_db_platform_id" {
 variable "vm_db_vpc_name" {
   type        = string
   default     = "develop-db"
-  description = "VPC network & subnet name for the database VM"  
+  description = "VPC network & subnet name"
 }
 
 variable "vm_db_default_cidr" {
   type        = list(string)
   default     = ["10.0.2.0/24"]
   description = "Default CIDR for the database VM"
+}
+
+variable "vms_resources" {
+  description = "CPU/RAM/fraction/hdd config for both VMs"
+  type = map(object({
+    cores         : number
+    memory        : number
+    core_fraction : number
+  }))
+  default = {
+    web = {
+      cores         = 2
+      memory        = 1
+      core_fraction = 20
+    }
+    db = {
+      cores         = 2
+      memory        = 1
+      core_fraction = 20
+    }
+  }
+}
+
+
+variable "common_metadata" {
+  description = "Common metadata for instances"
+  type = map(string)
+  default = {
+    serial-port-enable = "1"
+  }
 }
