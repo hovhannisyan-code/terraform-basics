@@ -13,8 +13,8 @@ data "yandex_compute_image" "ubuntu" {
   family = var.compute_image_family
 }
 resource "yandex_compute_instance" "platform" {
-  name        = var.instance_name
-  zone       = var.default_zone
+  name        = local.vm_web_full_name
+  zone        = var.default_zone
   platform_id = var.platform_id
   resources {
     cores         = 2

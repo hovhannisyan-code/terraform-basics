@@ -4,7 +4,7 @@ data "yandex_compute_image" "db" {
 }
 
 resource "yandex_vpc_subnet" "vm_db_develop" {
-  name           = var.vm_db_vpc_name
+  name           = local.vm_db_full_name
   zone           = var.vm_db_default_zone
   network_id     = yandex_vpc_network.develop.id
   v4_cidr_blocks = var.vm_db_default_cidr

@@ -165,3 +165,6 @@ test = [
 
 4.
 ![Terraform Outputs](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/terraform-outputs.png)
+
+5.
+![Local Vars](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/local-vars.png)
