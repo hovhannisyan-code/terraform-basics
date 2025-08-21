@@ -159,3 +159,6 @@ test = [
 
 2. 
 ![Fix Hardcode](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/fix-hardcode.png)
+
+3.
+![VM DB](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/vm-db.png)

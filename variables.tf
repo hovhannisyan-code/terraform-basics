@@ -55,3 +55,38 @@ variable "platform_id" {
   default     = "standard-v3"
   description = "Platform ID for the compute instance, e.g., standard-v3"  
 }
+
+variable "vm_db_image_family" {
+  type        = string
+  default     = "ubuntu-2004-lts"
+  description = "Family of the compute image for the database VM"
+}
+
+variable "vm_db_default_zone" {
+  type        = string
+  default     = "ru-central1-b"
+  description = "Default zone for the database VM"
+}
+
+variable "vm_db_instance_name" {
+  type        = string
+  default     = "netology-develop-platform-db"
+  description = "Name of the database VM instance"
+}
+variable "vm_db_platform_id" {
+  type        = string
+  default     = "standard-v3"
+  description = "Platform ID for the database VM, e.g., standard-v3"
+}
+
+variable "vm_db_vpc_name" {
+  type        = string
+  default     = "develop-db"
+  description = "VPC network & subnet name for the database VM"  
+}
+
+variable "vm_db_default_cidr" {
+  type        = list(string)
+  default     = ["10.0.2.0/24"]
+  description = "Default CIDR for the database VM"
+}
