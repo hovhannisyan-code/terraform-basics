@@ -157,3 +157,5 @@ test = [
 
 ![Curl](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/curl.png)
 
+2. 
+![Fix Hardcode](https://github.com/hovhannisyan-code/terraform-basics/blob/master/screenshots/fix-hardcode.png)

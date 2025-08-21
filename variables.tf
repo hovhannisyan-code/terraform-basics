@@ -36,3 +36,22 @@ variable "vms_ssh_root_key" {
   default     = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPTLtGJ6C+HiXfyz6Oa1vrRor0nstOKYdMOVhQ/c+2uj gor-home"
   description = "ssh-keygen -t ed25519"
 }
+
+variable "compute_image_family" {
+  type        = string
+  default     = "ubuntu-2004-lts"
+  description = "Family of the compute image to use, e.g., ubuntu-2004-lts"
+  
+}
+
+variable "instance_name" {
+  type        = string
+  default     = "netology-develop-platform-web"
+  description = "Name of the compute instance"  
+}
+
+variable "platform_id" {
+  type        = string
+  default     = "standard-v3"
+  description = "Platform ID for the compute instance, e.g., standard-v3"  
+}

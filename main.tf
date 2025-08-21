@@ -10,12 +10,12 @@ resource "yandex_vpc_subnet" "develop" {
 
 
 data "yandex_compute_image" "ubuntu" {
-  family = "ubuntu-2004-lts"
+  family = var.compute_image_family
 }
 resource "yandex_compute_instance" "platform" {
-  name        = "netology-develop-platform-web"
+  name        = var.instance_name
   zone       = var.default_zone
-  platform_id = "standard-v3"
+  platform_id = var.platform_id
   resources {
     cores         = 2
     memory        = 1
